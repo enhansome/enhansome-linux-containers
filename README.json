@@ -46,7 +46,7 @@
             "open_issues": 99,
             "owner": "opencontainers",
             "repo": "runtime-spec",
-            "stars": 3710,
+            "stars": 3713,
             "topics": [
               "containers",
               "docker",
@@ -147,7 +147,7 @@
             "open_issues": 249,
             "owner": "vmware",
             "repo": "photon",
-            "stars": 3185,
+            "stars": 3184,
             "topics": []
           },
           "first_seen": "2026-08-28T11:13:52.631Z"
@@ -171,10 +171,10 @@
             "language": null,
             "license": "Apache-2.0",
             "last_commit": "2026-11-26T13:56:23Z",
-            "open_issues": 101,
+            "open_issues": 102,
             "owner": "veggiemonk",
             "repo": "awesome-docker",
-            "stars": 37310,
+            "stars": 37313,
             "topics": [
               "awesome",
               "awesome-list",
@@ -211,10 +211,10 @@
             "language": "Go",
             "license": "Apache-2.0",
             "last_commit": "2026-11-28T04:18:47Z",
-            "open_issues": 36,
+            "open_issues": 44,
             "owner": "lxc",
             "repo": "incus",
-            "stars": 6737,
+            "stars": 6771,
             "topics": [
               "cloud",
               "containers",
@@ -296,10 +296,10 @@
             "language": "Rust",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T11:35:00Z",
-            "open_issues": 166,
+            "open_issues": 168,
             "owner": "firecracker-microvm",
             "repo": "firecracker",
-            "stars": 38257,
+            "stars": 38268,
             "topics": [
               "containers",
               "minimalist",
@@ -327,10 +327,10 @@
             "language": "Go",
             "license": "Apache-2.0",
             "last_commit": "2026-11-28T03:47:59Z",
-            "open_issues": 1019,
+            "open_issues": 1025,
             "owner": "podman-container-tools",
             "repo": "podman",
-            "stars": 33411,
+            "stars": 33421,
             "topics": [
               "containers",
               "docker",
@@ -354,10 +354,10 @@
             "language": "Go",
             "license": "Apache-2.0",
             "last_commit": "2026-11-28T07:19:04Z",
-            "open_issues": 177,
+            "open_issues": 176,
             "owner": "opencontainers",
             "repo": "runc",
-            "stars": 13588,
+            "stars": 13592,
             "topics": [
               "containers",
               "docker",
@@ -382,7 +382,7 @@
             "open_issues": 15,
             "owner": "p8952",
             "repo": "bocker",
-            "stars": 12722,
+            "stars": 12720,
             "topics": []
           },
           "first_seen": "2026-08-28T11:13:52.631Z"
@@ -426,11 +426,11 @@
             "id": 352051262,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T00:59:25Z",
-            "open_issues": 182,
+            "last_commit": "2026-11-29T04:48:43Z",
+            "open_issues": 179,
             "owner": "youki-dev",
             "repo": "youki",
-            "stars": 7719,
+            "stars": 7722,
             "topics": [
               "containers",
               "docker",
@@ -457,7 +457,7 @@
             "open_issues": 170,
             "owner": "lxc",
             "repo": "lxc",
-            "stars": 5306,
+            "stars": 5308,
             "topics": [
               "c",
               "containers",
@@ -483,7 +483,7 @@
             "open_issues": 224,
             "owner": "nestybox",
             "repo": "sysbox",
-            "stars": 3998,
+            "stars": 4000,
             "topics": [
               "container-runtime-security",
               "container-runtimes",
@@ -511,7 +511,7 @@
             "open_issues": 9,
             "owner": "google",
             "repo": "lmctfy",
-            "stars": 3397,
+            "stars": 3398,
             "topics": []
           },
           "first_seen": "2026-08-28T11:13:52.631Z"
@@ -769,7 +769,7 @@
             "open_issues": 220,
             "owner": "containers",
             "repo": "bubblewrap",
-            "stars": 9655,
+            "stars": 9660,
             "topics": [
               "linux-containers",
               "user-namespaces"
@@ -790,10 +790,10 @@
             "language": "C++",
             "license": "Apache-2.0",
             "last_commit": "2026-11-20T11:22:52Z",
-            "open_issues": 80,
+            "open_issues": 81,
             "owner": "google",
             "repo": "nsjail",
-            "stars": 4214,
+            "stars": 4215,
             "topics": [
               "chroot",
               "linux",
@@ -883,7 +883,7 @@
             "open_issues": 2,
             "owner": "parke",
             "repo": "lxroot",
-            "stars": 121,
+            "stars": 120,
             "topics": [
               "chroot",
               "chroot-environment",
@@ -919,7 +919,7 @@
             "open_issues": 3965,
             "owner": "moby",
             "repo": "moby",
-            "stars": 72316,
+            "stars": 72330,
             "topics": [
               "containers",
               "docker",
@@ -1076,10 +1076,10 @@
             "language": "Go",
             "license": "Apache-2.0",
             "last_commit": "2026-11-28T03:48:29Z",
-            "open_issues": 245,
+            "open_issues": 247,
             "owner": "podman-container-tools",
             "repo": "buildah",
-            "stars": 9208,
+            "stars": 9209,
             "topics": [
               "container",
               "container-image",
@@ -1281,7 +1281,7 @@
             "open_issues": 775,
             "owner": "portainer",
             "repo": "portainer",
-            "stars": 38927,
+            "stars": 38935,
             "topics": [
               "docker",
               "docker-compose",
@@ -1359,11 +1359,11 @@
                 "id": 131212638,
                 "language": "Go",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T04:33:26Z",
-                "open_issues": 1204,
+                "last_commit": "2026-11-29T01:19:48Z",
+                "open_issues": 1205,
                 "owner": "gvisor",
                 "repo": "gvisor",
-                "stars": 20145,
+                "stars": 20151,
                 "topics": [
                   "cncf",
                   "containers",
@@ -1393,7 +1393,7 @@
                 "open_issues": 28,
                 "owner": "docker",
                 "repo": "docker-bench-security",
-                "stars": 9716,
+                "stars": 9717,
                 "topics": []
               },
               "first_seen": "2026-08-28T11:13:52.631Z"
@@ -1410,11 +1410,11 @@
                 "id": 43526066,
                 "language": "Go",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-21T22:02:55Z",
+                "last_commit": "2026-11-28T22:02:39Z",
                 "open_issues": 72,
                 "owner": "goss-org",
                 "repo": "goss",
-                "stars": 6013,
+                "stars": 6011,
                 "topics": [
                   "devops",
                   "devops-tools",
@@ -1595,7 +1595,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T07:33:42.360Z",
+    "last_updated": "2026-11-29T07:07:48.385Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Linux Containers frameworks, libraries and software",

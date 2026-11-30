@@ -2,7 +2,7 @@
 
 [![#StandWithBelarus](https://img.shields.io/badge/Belarus-red?label=%23%20Stand%20With\&labelColor=white\&color=red) <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Presidential_Standard_of_Belarus_%28fictional%29.svg/240px-Presidential_Standard_of_Belarus_%28fictional%29.svg.png" width="20" height="20" alt="Voices From Belarus" />](https://bysol.org/en/) [![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/badges/StandWithUkraine.svg)](https://vshymanskyy.github.io/StandWithUkraine)
 
-[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 544,577 | 🐛 103 | 📅 2026-09-02
+[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 545,108 | 🐛 103 | 📅 2026-09-02
 
 ## Table of Contents
 
@@ -94,7 +94,7 @@ If you are seeking a skilled DevOps lead or architect to enhance your project, I
 
 ## Operating Systems
 
-* [Photon](https://github.com/vmware/photon) ⭐ 3,184 | 🐛 249 | 🌐 C | 📅 2026-11-27\
+* [Photon](https://github.com/vmware/photon) ⭐ 3,184 | 🐛 249 | 🌐 C | 📅 2026-11-30\
   Photon OS is a minimal Linux container host designed to have a small footprint and tuned for VMware platforms. Photon is intended to invite collaboration around running containerized and Linux applications in a virtualized environment.
 * [CoreOs](https://coreos.com/)\
   A lightweight Linux operating system designed for clustered deployments providing automation, security, and scalability for your most critical applications.
@@ -119,9 +119,9 @@ If you are seeking a skilled DevOps lead or architect to enhance your project, I
 
 ## Hypervisors
 
-* [Docker](https://github.com/veggiemonk/awesome-docker#cloud-infrastructure) ⭐ 37,313 | 🐛 102 | 📅 2026-11-26\
+* [Docker](https://github.com/veggiemonk/awesome-docker#cloud-infrastructure) ⭐ 37,315 | 🐛 104 | 📅 2026-11-26\
   An open platform for distributed applications for developers and sysadmins. **Standard de facto**.
-* [LXD](https://github.com/lxc/lxd) ⭐ 6,771 | 🐛 44 | 🌐 Go | 📅 2026-11-28\
+* [LXD](https://github.com/lxc/lxd) ⭐ 6,785 | 🐛 48 | 🌐 Go | 📅 2026-11-28\
   Daemon based on liblxc offering a REST API to manage LXC containers.
 * [Lithos](https://github.com/tailhook/lithos/) ⭐ 118 | 🐛 1 | 🌐 Rust | 📅 2019-03-13\
   Lithos is a process supervisor and containerizer for running services. It is not intended to be system init, but rather tries to be a base tool to build container orchestration.
@@ -134,19 +134,19 @@ If you are seeking a skilled DevOps lead or architect to enhance your project, I
 
 ## Containers
 
-* [firecracker](https://github.com/firecracker-microvm/firecracker) ⭐ 38,268 | 🐛 168 | 🌐 Rust | 📅 2026-11-27\
+* [firecracker](https://github.com/firecracker-microvm/firecracker) ⭐ 38,286 | 🐛 170 | 🌐 Rust | 📅 2026-11-27\
   Firecracker runs workloads in lightweight virtual machines, called microVMs, which combine the security and isolation properties provided by hardware virtualization technology with the speed and flexibility of containers.
-* [podman](https://github.com/containers/libpod) ⭐ 33,421 | 🐛 1,025 | 🌐 Go | 📅 2026-11-28\
+* [podman](https://github.com/containers/libpod) ⭐ 33,431 | 🐛 1,025 | 🌐 Go | 📅 2026-11-30\
   Full management of container lifecycle.
-* [runc](https://github.com/opencontainers/runc) ⭐ 13,592 | 🐛 176 | 🌐 Go | 📅 2026-11-28\
+* [runc](https://github.com/opencontainers/runc) ⭐ 13,594 | 🐛 178 | 🌐 Go | 📅 2026-11-30\
   runc is a CLI tool for spawning and running containers according to the OCS specification.
-* [Bocker](https://github.com/p8952/bocker) ⭐ 12,720 | 🐛 15 | 🌐 Shell | 📅 2017-12-09\
+* [Bocker](https://github.com/p8952/bocker) ⭐ 12,723 | 🐛 15 | 🌐 Shell | 📅 2017-12-09\
   Docker implemented in around 100 lines of bash.
 * [Rocket](https://github.com/coreos/rkt) ⚠️ Archived\
   rkt (pronounced "rock-it") is a CLI for running app containers on Linux. rkt is designed to be composable, secure, and fast. Based on AppC specification.
-* [youki](https://github.com/containers/youki) ⭐ 7,722 | 🐛 179 | 🌐 Rust | 📅 2026-11-29\
+* [youki](https://github.com/containers/youki) ⭐ 7,723 | 🐛 182 | 🌐 Rust | 📅 2026-11-29\
   A container runtime written in Rust.
-* [LXC](https://github.com/lxc/lxc) ⭐ 5,308 | 🐛 170 | 🌐 C | 📅 2026-11-12\
+* [LXC](https://github.com/lxc/lxc) ⭐ 5,309 | 🐛 169 | 🌐 C | 📅 2026-11-29\
   LXC is the well known set of tools, templates, library and language bindings. It's pretty low level, very flexible and covers just about every containment feature supported by the upstream kernel.
 * [sysbox](https://github.com/nestybox/sysbox) ⭐ 4,000 | 🐛 224 | 🌐 Shell | 📅 2026-11-23\
   Sysbox is a "runc" that creates secure (rootless) containers / pods that run not just microservices, but most workloads that run in VMs (e.g., systemd, Docker, and Kubernetes), seamlessly.
@@ -179,9 +179,9 @@ If you are seeking a skilled DevOps lead or architect to enhance your project, I
 
 ## Sandboxes
 
-* [Bubblewrap](https://github.com/projectatomic/bubblewrap) ⭐ 9,660 | 🐛 220 | 🌐 C | 📅 2026-11-25\
+* [Bubblewrap](https://github.com/projectatomic/bubblewrap) ⭐ 9,669 | 🐛 220 | 🌐 C | 📅 2026-11-25\
   Run applications in a sandbox using Linux namespaces without root privileges, with user namespacing provided via setuid binary.
-* [NsJail](https://github.com/google/nsjail) ⭐ 4,215 | 🐛 81 | 🌐 C++ | 📅 2026-11-20\
+* [NsJail](https://github.com/google/nsjail) ⭐ 4,217 | 🐛 81 | 🌐 C++ | 📅 2026-11-20\
   NsJail is a process isolation tool for Linux. It makes use of the namespacing, resource control, and seccomp-bpf syscall filter subsystems of the Linux kernel.
 * [singularity](https://github.com/singularityware/singularity) ⭐ 2,631 | 🐛 0 | 🌐 Go | 📅 2022-10-10\
   Universal application containers for Linux.
@@ -198,7 +198,7 @@ If you are seeking a skilled DevOps lead or architect to enhance your project, I
 
 ## Partial Access
 
-* [Moby](https://github.com/moby/moby) ⭐ 72,330 | 🐛 3,965 | 🌐 Go | 📅 2026-11-28\
+* [Moby](https://github.com/moby/moby) ⭐ 72,338 | 🐛 3,973 | 🌐 Go | 📅 2026-11-28\
   A "Lego set" of toolkit components for containers software created by Docker.
 * [python-nsenter](https://github.com/zalando/python-nsenter) ⚠️ Archived\
   This Python package allows entering Linux kernel namespaces (mount, IPC, net, PID, user and UTS) by doing the "setns" syscall.
@@ -217,15 +217,15 @@ If you are seeking a skilled DevOps lead or architect to enhance your project, I
 
 ## Filesystem
 
-* [dive](https://github.com/wagoodman/dive) ⭐ 54,774 | 🐛 156 | 🌐 Go | 📅 2026-11-19\
+* [dive](https://github.com/wagoodman/dive) ⭐ 54,777 | 🐛 157 | 🌐 Go | 📅 2026-11-29\
   A tool for exploring each layer in a docker image.
 * [kaniko](https://github.com/GoogleContainerTools/kaniko) ⚠️ Archived\
   Kaniko is a tool to build container images from a Dockerfile, inside a container or Kubernetes cluster.
-* [skopeo](https://github.com/projectatomic/skopeo) ⭐ 11,446 | 🐛 78 | 🌐 Go | 📅 2026-11-24\
+* [skopeo](https://github.com/projectatomic/skopeo) ⭐ 11,447 | 🐛 79 | 🌐 Go | 📅 2026-11-24\
   Work with remote images registries - retrieving information, images, signing content.
-* [buildah](https://github.com/projectatomic/buildah) ⭐ 9,209 | 🐛 247 | 🌐 Go | 📅 2026-11-28\
+* [buildah](https://github.com/projectatomic/buildah) ⭐ 9,208 | 🐛 247 | 🌐 Go | 📅 2026-11-28\
   A tool which facilitates building OCI container images.
-* [go-containerregistry](https://github.com/google/go-containerregistry) ⭐ 4,151 | 🐛 168 | 🌐 Go | 📅 2026-11-25\
+* [go-containerregistry](https://github.com/google/go-containerregistry) ⭐ 4,153 | 🐛 168 | 🌐 Go | 📅 2026-11-25\
   Go library and CLIs for working with container registries.
 * [img](https://github.com/jessfraz/img) ⭐ 3,988 | 🐛 109 | 🌐 Go | 📅 2024-05-19\
   Standalone, daemon-less, unprivileged Dockerfile and OCI compatible container image builder.
@@ -242,9 +242,9 @@ If you are seeking a skilled DevOps lead or architect to enhance your project, I
 
 ## Dashboard
 
-* [portainer](https://github.com/portainer/portainer) ⭐ 38,935 | 🐛 775 | 🌐 TypeScript | 📅 2026-11-27\
+* [portainer](https://github.com/portainer/portainer) ⭐ 38,941 | 🐛 775 | 🌐 TypeScript | 📅 2026-11-27\
   Lightweight Docker management UI.
-* [swarmpit](https://github.com/swarmpit/swarmpit) ⭐ 3,509 | 🐛 177 | 🌐 Clojure | 📅 2026-10-13\
+* [swarmpit](https://github.com/swarmpit/swarmpit) ⭐ 3,510 | 🐛 177 | 🌐 Clojure | 📅 2026-10-13\
   Lightweight mobile-friendly Docker Swarm management UI.
 * [LXC-Web-Panel](https://lxc-webpanel.github.io/)\
   Web panel for LXC on Ubuntu.
@@ -262,11 +262,11 @@ If you are seeking a skilled DevOps lead or architect to enhance your project, I
 
 ### Tools
 
-* [gvisor](https://github.com/google/gvisor) ⭐ 20,151 | 🐛 1,205 | 🌐 Go | 📅 2026-11-29\
+* [gvisor](https://github.com/google/gvisor) ⭐ 20,162 | 🐛 1,216 | 🌐 Go | 📅 2026-11-29\
   gVisor is a user-space kernel, written in Go, that implements a substantial portion of the Linux system surface. It includes an Open Container Initiative (OCI) runtime called runsc that provides an isolation boundary between the application and the host kernel. The runsc runtime integrates with Docker and Kubernetes, making it simple to run sandboxed containers.
 * [Docker bench security](https://github.com/docker/docker-bench-security) ⭐ 9,717 | 🐛 28 | 🌐 Shell | 📅 2026-06-04\
   The Docker Bench for Security is a script that checks for dozens of common best-practices around deploying Docker containers in production.
-* [goss](https://github.com/aelsabbahy/goss) ⭐ 6,011 | 🐛 72 | 🌐 Go | 📅 2026-11-28\
+* [goss](https://github.com/aelsabbahy/goss) ⭐ 6,011 | 🐛 68 | 🌐 Go | 📅 2026-11-29\
   Quick and Easy server testing/validation.
 * [bane](https://github.com/jfrazelle/bane) ⭐ 1,228 | 🐛 4 | 🌐 Go | 📅 2020-09-17\
   Custom AppArmor profile generator for docker containers.
@@ -408,4 +408,4 @@ If you can communicate or attack one of these as a privileged process, you can o
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
